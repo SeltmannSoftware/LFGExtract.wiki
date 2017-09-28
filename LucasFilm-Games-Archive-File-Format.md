@@ -1,7 +1,3 @@
-	Welcome to the LFG Archive Utility Wiki.  
-
-	LucasFilm Games file archive format:
-
 	 -- HEADER: ALL ARCHIVE FILES (8 bytes) -------------------------------------------------------------------
 	 File offset	Length	Field
 	 0000-0003	4	'LFG!'
