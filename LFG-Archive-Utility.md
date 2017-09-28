@@ -1,4 +1,4 @@
-	Welcome to the LFG Archive Creator Wiki.  
+	Welcome to the LFG Archive Utility Wiki.  
 
 	LucasFilm Games file archive format:
 
