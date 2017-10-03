@@ -21,23 +21,23 @@ A literal token using direct literal representation (first header byte 0) is alw
 
 The copy length has the following representation:
 
-    Length (bytes to be copied)		Bitstream representation
-    2					101 
-    3 					11
-    4					100
-    5					011
-    6					0101
-    7					0100
-    8					0011
-    9					00101
-    10 + x				00100x					[0,  1]
-    12 + x				00011xx					[0,  3]
-    16 + x				00010xxx				[0,  7]
-    24 + x				000011xxxx				[0, 15]
-    40 + x 				000010xxxxx				[0, 31]
-    72 + x				000001xxxxxx				[0, 63]
+    Length (bytes to be copied)	Bitstream representation
+    2				101 
+    3 				11
+    4				100
+    5				011
+    6				0101
+    7				0100
+    8				0011
+    9				00101
+    10 + x			00100x					[0,  1]
+    12 + x			00011xx					[0,  3]
+    16 + x			00010xxx				[0,  7]
+    24 + x			000011xxxx				[0, 15]
+    40 + x 			000010xxxxx				[0, 31]
+    72 + x			000001xxxxxx				[0, 63]
     136 + x 				0000001xxxxxxx				[0,127]
-    264 + x				0000000xxxxxxxx				[0,255]
+    264 + x			0000000xxxxxxxx				[0,255]
 
 The bits represented by x in the table are assembled with least significant bit first. The maximum length that can be represented by this is 519. However, the token corresponding to length 519 indicates 'end of stream.'  Thus, the largest usable length is 518 bytes.
 
